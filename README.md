@@ -66,5 +66,5 @@
 ---
 
 <p align="center">
-  Criado por <a href="https://github.com/rilker"><b>Rilker Andrade</b></a> · © 2026
+  Criado por <a href="https://github.com/rilker"><b>Rylker Andrade</b></a> · © 2026
 </p>
