@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icone.png" width="110" alt="Turbo PC" />
+  <img src="assets/logo-turbo.png" width="110" alt="Turbo PC" />
 </p>
 
 <h1 align="center">Turbo PC</h1>
