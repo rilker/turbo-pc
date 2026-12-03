@@ -11,14 +11,18 @@
 
 <p align="center">
   <a href="https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC.exe">
-    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Turbo PC" />
+    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge" alt="Baixar o Turbo PC" />
   </a>
   <a href="Tutorial-TurboPC.pdf">
-    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Tutorial em PDF" />
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge" alt="Tutorial em PDF" />
   </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
   <img src="https://img.shields.io/github/v/release/rilker/turbo-pc?style=for-the-badge&label=vers%C3%A3o&color=7c3aed" alt="Versão" />
   <img src="https://img.shields.io/github/downloads/rilker/turbo-pc/total?style=for-the-badge&label=downloads&color=f59e0b" alt="Downloads" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-limpeza.png" width="820" alt="Limpeza de disco do Turbo PC" />
 </p>
 
 ---
@@ -36,6 +40,10 @@
 | 📄 | **Relatório para o cliente** | Gera um PDF com tudo sobre o computador. |
 
 **Feito para quem não entende de computador:** tudo em português, com explicação em cada botão, e **nada é apagado sem a sua confirmação**.
+
+<p align="center">
+  <img src="assets/tela-ferramentas.png" width="820" alt="Ferramentas de TI do Turbo PC" />
+</p>
 
 ---
 
