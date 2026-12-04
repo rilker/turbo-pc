@@ -29,14 +29,15 @@
 
 ## 📥 Como instalar
 
-**[Baixar o instalador do Turbo PC](https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC-Instalador-2.0.0.exe)** (Windows 10 e 11, 7 dias grátis)
+**[Baixar o instalador do Turbo PC](https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar** e depois em **Concluir**.
-4. Ao abrir o programa, o Windows pede **permissão de administrador**: clique em **Sim**. Ele precisa disso para funcionar.
 
-<sub>Para conferir o arquivo (SHA-256): `a2635a5e5c498c8cf0531c9b7335f0d14a3ff114c798ef6f4f7729a7ad164ad2`</sub>
+🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
+
+<sub>Para conferir o arquivo (SHA-256): `12df23e8da336eb1f66dc736d6574bf245c233f0b5ac8c319a0b083e1ad2e137`</sub>
 
 ---
 
