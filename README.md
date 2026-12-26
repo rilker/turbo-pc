@@ -29,20 +29,17 @@
 
 ## 📥 Como instalar
 
-<p>
-  <a href="https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC-Instalador.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-Windows%2010%20e%2011-0b5fd3?style=for-the-badge" alt="Baixar o instalador" /></a>
-  <a href="https://github.com/rilker/turbo-pc/releases"><img src="https://img.shields.io/github/downloads/rilker/turbo-pc/total?style=flat&label=Downloads&color=4c8eda&cacheSeconds=300" alt="Downloads" /></a>
-</p>
-
 **[Baixar o instalador do Turbo PC](https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
-3. Clique em **Instalar** e depois em **Concluir**.
+3. Clique em **Instalar** e depois em **Concluir**. O Windows pede a permissão de administrador: clique em **Sim**.
+
+🌐 **O teste grátis precisa de internet** ao abrir o programa. Quem já comprou usa normalmente sem internet.
 
 🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
 
-<sub>Para conferir o arquivo (SHA-256): `f222ef5be3bea3fde29e00fc007ba0a28bba8e67771ffa8acff64ece8f08ad87`</sub>
+<sub>Para conferir o arquivo (SHA-256): `ca72e449ea55817dc40125ac5780cf266a082348c1a2f1581eff40782dd91b95`</sub>
 
 ---
 
